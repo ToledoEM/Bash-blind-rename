@@ -6,6 +6,7 @@ on:
     paths:
       - "docs/**"
       - "zensical.toml"
+      - "overrides/**"
       - ".github/workflows/gh-pages.yml"
   workflow_dispatch:
 
